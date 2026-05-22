@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: guias
+    env: go
+    buildCommand: go build -o control-guias
+    startCommand: ./control-guias
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: UPLOAD_DIR
+        value: /var/data/images
+      - key: DB_PATH
+        value: /var/data/trackpack.db
+      - key: MAX_SIZE_MB
+        value: "50"
+      - key: SERVER_URL
+        sync: false

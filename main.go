@@ -31,7 +31,7 @@ var (
 	db         *sql.DB
 	startTime  = time.Now()
 	dbPath     = envOrDefault("DB_PATH", "./data/trackpack.db")
-	backupDir  = "./data/backups"
+	backupDir  = envOrDefault("BACKUP_DIR", filepath.Join(filepath.Dir(dbPath), "backups"))
 )
 
 type DashboardData struct {
