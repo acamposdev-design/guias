@@ -1,0 +1,27 @@
+# Binarios
+control-guias
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Directorios de datos
+data/
+images/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Go
+vendor/
+*.test
+*.out
